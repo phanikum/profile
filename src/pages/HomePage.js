@@ -13,6 +13,14 @@ const HomePage = () => {
 
   const projects = [
     {
+      title: '🍽️ Noshly',
+      whatItIs: 'Noshly is a conversational AI food concierge that helps users discover and order from local restaurants through natural language interactions. Users chat with an AI assistant powered by Google Gemini that understands food preferences, finds nearby restaurants using Google Places API, fetches real menus, and guides users through personalized ordering with comprehensive order tracking and history management. The application delivers a complete end-to-end food ordering experience through an intuitive chat interface.',
+      whyIBuiltIt: 'I built Noshly to demonstrate rapid AI-powered prototyping capabilities using modern development tools, specifically Visual Studio, Cline and Google AI Studio. This project showcases how AI can dramatically accelerate development from concept to deployment - most of the code was generated through AI assistance. The application serves as a proof-of-concept for integrating multiple AI services (Gemini for conversation, Google Places for location data) into a cohesive user experience, while demonstrating modern CI/CD practices with seamless Vercel auto-deployment.',
+      stack: 'React TypeScript, Google Gemini API, Google Places API, Vite, Tailwind CSS, Vercel',
+      status: 'Live & AI-Powered (Oct 2025)',
+      demoLink: 'https://noshly-delta.vercel.app/',
+    },
+    {
       title: '🧠 SmartyQuest',
       whatItIs: 'SmartyQuest is an engaging and educational quiz platform designed for children aged 8–12, featuring fun, engaging questions about science, nature, and the world. The application is built using the React framework to deliver a fast, responsive, and interactive user experience across modern browsers and devices. The platform\'s primary goal is to make learning accessible and entertaining through dynamic content delivery.',
       whyIBuiltIt: 'The project\'s technical architecture is a direct experiment in Generative AI integration and Cloud-Native scaling. Content is dynamically sourced from GPT-4o, processed for safety and age-appropriateness, and then stored in an AWS S3 bucket. This serverless data pipeline demonstrates key executive priorities: cost optimization (near-zero idle costs), massive scalability (decoupling content generation from runtime), and the ability to establish MLOps patterns for reliably and securely integrating third-party LLM services into a production environment.',
@@ -118,12 +126,12 @@ const HomePage = () => {
 
           <div className="space-y-6">
             {projects.map((project, index) => (
-              <div key={index} className={`${index === 0 ? 'bg-gradient-to-br from-green-50 to-emerald-100 border-green-200' : 'bg-gradient-to-br from-orange-50 to-amber-100 border-orange-200'} border p-6 rounded-xl shadow-lg hover:shadow-xl transition-shadow duration-300`}>
-                <h4 className={`text-xl font-semibold mb-4 ${index === 0 ? 'text-green-800' : 'text-orange-800'}`}>{project.title}</h4>
+              <div key={index} className={`${index === 0 ? 'bg-gradient-to-br from-purple-50 to-indigo-100 border-purple-200' : index === 1 ? 'bg-gradient-to-br from-green-50 to-emerald-100 border-green-200' : 'bg-gradient-to-br from-orange-50 to-amber-100 border-orange-200'} border p-6 rounded-xl shadow-lg hover:shadow-xl transition-shadow duration-300`}>
+                <h4 className={`text-xl font-semibold mb-4 ${index === 0 ? 'text-purple-800' : index === 1 ? 'text-green-800' : 'text-orange-800'}`}>{project.title}</h4>
                 
                 {/* What the Project Is Section */}
                 <div className="mb-4">
-                  <h5 className={`text-lg font-semibold mb-2 ${index === 0 ? 'text-green-700' : 'text-orange-700'}`}>
+                  <h5 className={`text-lg font-semibold mb-2 ${index === 0 ? 'text-purple-700' : index === 1 ? 'text-green-700' : 'text-orange-700'}`}>
                     🔍 What the Project Is
                   </h5>
                   <p className="text-gray-700 leading-relaxed">{project.whatItIs}</p>
@@ -131,7 +139,7 @@ const HomePage = () => {
 
                 {/* Why I Built It Section */}
                 <div className="mb-4">
-                  <h5 className={`text-lg font-semibold mb-2 ${index === 0 ? 'text-green-700' : 'text-orange-700'}`}>
+                  <h5 className={`text-lg font-semibold mb-2 ${index === 0 ? 'text-purple-700' : index === 1 ? 'text-green-700' : 'text-orange-700'}`}>
                     💡 Why I Built It
                   </h5>
                   <p className="text-gray-700 leading-relaxed">{project.whyIBuiltIt}</p>
@@ -140,7 +148,7 @@ const HomePage = () => {
                 <div className="flex flex-wrap items-center gap-4 text-sm mb-4">
                   <div className="flex items-center gap-2">
                     <span className="font-medium text-gray-700">Tech Stack:</span>
-                    <span className={`font-mono px-3 py-1 rounded-full text-xs ${index === 0 ? 'bg-green-100 text-green-700' : 'bg-orange-100 text-orange-700'}`}>{project.stack}</span>
+                    <span className={`font-mono px-3 py-1 rounded-full text-xs ${index === 0 ? 'bg-purple-100 text-purple-700' : index === 1 ? 'bg-green-100 text-green-700' : 'bg-orange-100 text-orange-700'}`}>{project.stack}</span>
                   </div>
                   <div className="flex items-center gap-2">
                     <span className="font-medium text-gray-700">Status:</span>
@@ -149,8 +157,14 @@ const HomePage = () => {
                 </div>
                 <div className="flex flex-wrap gap-4">
                   {project.demoLink && (
-                    <a href={project.demoLink} className={`inline-flex items-center px-4 py-2 rounded-lg font-medium transition-colors duration-200 ${index === 0 ? 'bg-green-100 hover:bg-green-200 text-green-800' : 'bg-orange-100 hover:bg-orange-200 text-orange-800'}`}>
-                      {project.demoLink.includes('smartyquest') ? '🚀 Try SmartyQuest' : '🏪 Visit App Mart'}
+                    <a 
+                      href={project.demoLink} 
+                      target={project.demoLink.startsWith('http') ? '_blank' : '_self'}
+                      rel={project.demoLink.startsWith('http') ? 'noopener noreferrer' : undefined}
+                      className={`inline-flex items-center px-4 py-2 rounded-lg font-medium transition-colors duration-200 ${index === 0 ? 'bg-green-100 hover:bg-green-200 text-green-800' : index === 1 ? 'bg-blue-100 hover:bg-blue-200 text-blue-800' : 'bg-orange-100 hover:bg-orange-200 text-orange-800'}`}
+                    >
+                      {project.demoLink.includes('noshly') ? '🍽️ Try Noshly' : 
+                       project.demoLink.includes('smartyquest') ? '🚀 Try SmartyQuest' : '🏪 Visit App Mart'}
                     </a>
                   )}
                 </div>
