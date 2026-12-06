@@ -53,72 +53,45 @@ const HomePage = () => {
           </h2>
           
           <p className="text-gray-600 mt-4 leading-relaxed">
-            <span className="text-2xl mr-2">👋</span> 
-            I'm a technology leader with <strong>20+ years of experience</strong> building global engineering organizations and
-             delivering high-impact, scalable products. My expertise spans building high-performance distributed systems, leading multi-year
-              cloud transformations, launching 0-1 flagship products in a high pace environment  and growing senior talent. I am currently 
-              focused on defining and implementing critical technology that powers discovery, monetization, engagement and retention of
-              a new customer facing product powered by <strong>Gen AI</strong>.
+            <span className="text-2xl mr-2">👋</span>
+            Hello! I'm a technology leader with 20+ years of experience in distributed systems, cloud and, more recently, generative AI products in production. I currently lead Alexa Growth engineering at Amazon.
+          </p>
+          <p className="text-gray-600 mt-4 leading-relaxed">
+            In my own time I build small projects with AI agents. This page shows how my practice has evolved, from an IDE with an AI plugin in 2025 to repos I direct through an agent in 2026. My full background is in my resume.
           </p>
         </header>
 
-        {/* --- PROFESSIONAL FOCUS --- */}
+        {/* --- HOW I BUILD NOW --- */}
         <section className="py-8 border-b border-gray-100">
           <h3 className="text-2xl font-bold text-gray-800 mb-4 flex items-center">
             <Target className="w-5 h-5 mr-2 text-purple-600" />
-            Professional Focus & Expertise
+            How I build now
           </h3>
-          <div className="grid md:grid-cols-2 gap-6 text-gray-700">
-            <div className="bg-gradient-to-br from-purple-50 to-purple-100 p-5 rounded-xl shadow-md border border-purple-200">
-              <p className="font-semibold text-lg text-purple-800 mb-3">Leadership & Strategy</p>
-              <ul className="list-disc list-inside space-y-2 ml-2 text-sm text-gray-700">
-                <li>Organizational Design, Site Strategy & Succession Planning</li>
-                <li> Cross-Functional Team Management, Operational Excellence </li>
-                <li>Specializing in talent development (Amazon Bar Raiser)</li>
-                <li>Mentorship, Coaching & Leadership Pipeline Development (growing leaders up to Sr. SDM, Principal TPM and Principal Engineer)</li>
-              </ul>
-            </div>
-            <div className="bg-gradient-to-br from-blue-50 to-blue-100 p-5 rounded-xl shadow-md border border-blue-200">
-              <p className="font-semibold text-lg text-blue-800 mb-3">Technical Expertise</p>
-              <ul className="list-disc list-inside space-y-2 ml-2 text-sm text-gray-700">
-                <li>FinTech, Digital Subscription & Monetization Systems</li>
-                <li>High-Performance Distributed Systems & Cloud (AWS) Architecture</li>
-                <li>Generative AI / Large Language Models (LLM) Integration</li>
-                <li> Mobile, Multi-modal Device Software & Accessibility Technology</li> 
-              </ul>
-            </div>
+          <div className="bg-gradient-to-br from-purple-50 to-purple-100 p-5 rounded-xl shadow-md border border-purple-200">
+            <p className="text-gray-700 leading-relaxed">
+              I try to stay close to the frontier of how AI agents are used in engineering and bring what works to my teams. Four ideas guide me: put the right tooling in place to harness what agents can do, evaluate their output continuously, shorten the path from idea to release, and build all of this into the culture so it doesn't depend on a few enthusiasts. I use my own projects to test these habits first-hand.
+            </p>
           </div>
         </section>
 
-        {/* --- CONTACT & CREDENTIALS --- */}
+        {/* --- 2026 EXPERIMENTS --- */}
         <section className="py-8 border-b border-gray-100">
           <h3 className="text-2xl font-bold text-gray-800 mb-4 flex items-center">
-            <Code className="w-5 h-5 mr-2 text-purple-600" />
-            Contact & Credentials
+            <Zap className="w-5 h-5 mr-2 text-purple-600" />
+            2026 Experiments
           </h3>
-          <div className="grid grid-cols-2 sm:grid-cols-3 md:grid-cols-5 gap-4">
-            {contactLinks.map((link) => (
-                <a 
-                key={link.title}
-                href={link.href}
-                target="_blank"
-                rel="noopener noreferrer"
-                title={link.title}
-                download={link.title === 'Resume' ? 'PhaniBhamidipati.pdf' : undefined}
-                className="flex flex-col items-center justify-center p-3 bg-purple-50 hover:bg-purple-100 rounded-xl transition duration-200 shadow-md hover:shadow-lg transform hover:scale-105"
-              >
-                <link.icon className="w-6 h-6 text-purple-700 mb-1" />
-                <span className="text-xs font-medium text-gray-700 text-center">{link.text.split(' ')[0]}</span>
-              </a>
-            ))}
+          <div className="bg-gradient-to-br from-blue-50 to-blue-100 p-5 rounded-xl shadow-md border border-blue-200">
+            <p className="text-gray-700 leading-relaxed italic">
+              Coming soon.
+            </p>
           </div>
         </section>
 
-        {/* --- PERSONAL PROJECTS --- */}
-        <section className="pt-8">
+        {/* --- 2025 EXPERIMENTS --- */}
+        <section className="py-8 border-b border-gray-100">
           <h3 className="text-2xl font-bold text-gray-800 mb-4 flex items-center">
             <Zap className="w-5 h-5 mr-2 text-purple-600" />
-            Personal Projects: Demonstrating Hands-On Experience (and also some weekend fun)
+            2025 Experiments
           </h3>
           <p className="text-gray-600 mb-6 italic">
             These projects are working prototypes to explore AI tools, modern web development and cloud integration patterns. They're entirely experimental in nature.
@@ -173,13 +146,37 @@ const HomePage = () => {
           </div>
         </section>
 
+        {/* --- CONTACT & CREDENTIALS --- */}
+        <section className="pt-8">
+          <h3 className="text-2xl font-bold text-gray-800 mb-4 flex items-center">
+            <Code className="w-5 h-5 mr-2 text-purple-600" />
+            Contact & Credentials
+          </h3>
+          <div className="grid grid-cols-2 sm:grid-cols-3 md:grid-cols-5 gap-4">
+            {contactLinks.map((link) => (
+                <a 
+                key={link.title}
+                href={link.href}
+                target="_blank"
+                rel="noopener noreferrer"
+                title={link.title}
+                download={link.title === 'Resume' ? 'PhaniBhamidipati.pdf' : undefined}
+                className="flex flex-col items-center justify-center p-3 bg-purple-50 hover:bg-purple-100 rounded-xl transition duration-200 shadow-md hover:shadow-lg transform hover:scale-105"
+              >
+                <link.icon className="w-6 h-6 text-purple-700 mb-1" />
+                <span className="text-xs font-medium text-gray-700 text-center">{link.text.split(' ')[0]}</span>
+              </a>
+            ))}
+          </div>
+        </section>
+
         {/* --- FOOTER / COPYRIGHT --- */}
         <footer className="mt-10 pt-6 border-t border-gray-100 text-center">
             <p className="text-sm text-gray-500">
-                &copy; 2025 Phani Bhamidipati. All rights reserved.
+                &copy; 2026 Phani Bhamidipati. All rights reserved.
             </p>
             <p className="text-xs text-gray-400 mt-2">
-                Built as a functional proof of concept using the React Framework, developed in VS Code and Cline plugin.
+                Built as a functional proof of concept using the React Framework, directed through Antigravity.
             </p>
         </footer>
         
