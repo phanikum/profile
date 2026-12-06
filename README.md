@@ -104,7 +104,7 @@ npm run build
 
 ## Deployment
 
-Pushing to `main` triggers `.github/workflows/deploy.yml`, which runs on `ubuntu-latest` with Node `20`:
+Pushing to `main` triggers `.github/workflows/deploy.yml`, which runs on `ubuntu-latest` with Node `26`:
 1. `npm install`
 2. `npm run build`
 3. Uploads `./build` and deploys to GitHub Pages (`https://phanikum.github.io/profile/`).
