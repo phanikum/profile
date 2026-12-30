@@ -134,9 +134,17 @@ const HomePage = () => {
             Amazon&apos;s cash and receivables systems ($300B+ annually) onto AWS.
           </p>
           <p className="mt-3 text-[14.5px] leading-[1.65] text-[#33444f]">
-            Outside work, I build small software projects to stay close to how AI-assisted
-            engineering works in practice — moving from IDE plugins in 2025 to full repositories
-            directed through an agent in 2026.
+            All projects listed below are <strong className="font-semibold text-[#1b2a33]">personal projects</strong> built on my own time to stay close to how AI-assisted engineering works in practice — moving from IDE plugins in 2025 to full repositories directed through an agent in 2026. For my professional work, roles, and track record, see my{' '}
+            <a
+              href={`${process.env.PUBLIC_URL}/Phani_Bhamidipati_Resume.pdf`}
+              target="_blank"
+              rel="noopener noreferrer"
+              download="Phani_Bhamidipati_Resume.pdf"
+              className="text-[#1a4f8b] hover:text-[#0b5c6b] underline decoration-[#1a4f8b]/40 underline-offset-2 transition-colors"
+            >
+              resume
+            </a>
+            .
           </p>
           <p className="mt-3 text-[13px] leading-relaxed text-[#33444f]">
             <strong className="font-semibold text-[#1b2a33]">Expertise:</strong> Cloud and
@@ -148,7 +156,7 @@ const HomePage = () => {
 
         {/* 2026 Flagship — Agent-directed */}
         <section className="mt-10">
-          <SectionHeading>2026 — Agent-Directed Projects</SectionHeading>
+          <SectionHeading>Personal Projects · 2026 (Agent-Directed)</SectionHeading>
 
           <article className="border-l-2 border-[#0b5c6b] bg-[#f6f9fa] pl-5 pr-5 py-4">
             <div className="flex flex-wrap items-baseline justify-between gap-2">
@@ -212,7 +220,7 @@ const HomePage = () => {
 
         {/* 2025 Experiments */}
         <section className="mt-10">
-          <SectionHeading>2025 — IDE &amp; AI Plugin Experiments</SectionHeading>
+          <SectionHeading>Personal Projects · 2025 (IDE &amp; AI Plugins)</SectionHeading>
           <div className="space-y-5">
             {earlierProjects.map((project) => (
               <article key={project.title}>
