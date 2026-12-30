@@ -19,8 +19,8 @@ const HomePage = () => {
       href: 'https://noshly-delta.vercel.app/',
       external: true,
       description:
-        'Conversational food concierge using Google Gemini and Google Places to find nearby restaurants, browse menus, and track orders through chat. Built with Cline and Google AI Studio to test multi-API orchestration and automated Vercel deployments.',
-      stack: 'React · TypeScript · Gemini API · Google Places · Vite · Vercel',
+        'Built in Oct 2025 to explore rapid AI-assisted prototyping with Cline and Google AI Studio, pairing Gemini conversation with mock/restaurant menus, order tracking, and automated Vercel deploys. Kept intentionally close to its original 2025 form to show progression; lightly patched in Dec 2026 to proxy the Gemini API key server-side and run on the free tier.',
+      stack: 'React · TypeScript · Gemini API · Vite · Vercel',
     },
     {
       title: 'SmartyQuest',
