@@ -7,7 +7,6 @@ import {
   Layers,
   Linkedin,
   Mail,
-  Phone,
   ShieldCheck,
   Sparkles,
   Target,
@@ -15,40 +14,6 @@ import {
 } from 'lucide-react';
 
 const HomePage = () => {
-  const contactLinks = [
-    {
-      icon: FileText,
-      text: 'Resume',
-      href: `${process.env.PUBLIC_URL}/PhaniBhamidipati.pdf`,
-      title: 'Resume',
-      download: 'PhaniBhamidipati.pdf',
-    },
-    {
-      icon: Mail,
-      text: 'Email',
-      href: 'mailto:phanikumar.bhamidipati@gmail.com',
-      title: 'Email',
-    },
-    {
-      icon: Phone,
-      text: 'Phone',
-      href: 'tel:+18325404139',
-      title: 'Phone',
-    },
-    {
-      icon: Linkedin,
-      text: 'LinkedIn',
-      href: 'https://www.linkedin.com/in/phanibhamidipati/',
-      title: 'LinkedIn',
-    },
-    {
-      icon: Code,
-      text: 'GitHub',
-      href: 'https://github.com/phanikum',
-      title: 'GitHub',
-    },
-  ];
-
   const principles = [
     {
       title: 'Agent Tooling',
@@ -193,6 +158,13 @@ const HomePage = () => {
             >
               <Code className="w-3.5 h-3.5" />
               GitHub
+            </a>
+            <a
+              href="mailto:phanikumar.bhamidipati@gmail.com"
+              className="inline-flex items-center gap-1.5 px-3.5 py-2 rounded-lg border border-slate-200 bg-white text-slate-700 text-xs sm:text-sm font-medium hover:bg-slate-50 transition-colors"
+            >
+              <Mail className="w-3.5 h-3.5" />
+              Email
             </a>
           </div>
         </header>
@@ -352,30 +324,6 @@ const HomePage = () => {
                     </a>
                   </div>
                 </article>
-              ))}
-            </div>
-          </section>
-
-          {/* --- CONTACT & CREDENTIALS --- */}
-          <section className="pt-2">
-            <div className="flex items-center gap-2 mb-4">
-              <Code className="w-5 h-5 text-slate-600" />
-              <h2 className="text-xl font-bold text-slate-900">Contact &amp; Credentials</h2>
-            </div>
-            <div className="grid grid-cols-2 sm:grid-cols-3 md:grid-cols-5 gap-3">
-              {contactLinks.map((link) => (
-                <a
-                  key={link.title}
-                  href={link.href}
-                  target="_blank"
-                  rel="noopener noreferrer"
-                  title={link.title}
-                  download={link.download}
-                  className="flex flex-col items-center justify-center p-3 bg-slate-50 hover:bg-slate-100 border border-slate-200 rounded-xl transition-colors"
-                >
-                  <link.icon className="w-5 h-5 text-slate-700 mb-1" />
-                  <span className="text-xs font-medium text-slate-700">{link.text}</span>
-                </a>
               ))}
             </div>
           </section>
