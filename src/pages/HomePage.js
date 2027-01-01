@@ -154,9 +154,9 @@ const HomePage = () => {
           </p>
         </section>
 
-        {/* 2026 Flagship — Agent-directed */}
+        {/* 2026–2027 Flagship — Agent-directed */}
         <section className="mt-10">
-          <SectionHeading>Personal Projects · 2026 (Agent-Directed)</SectionHeading>
+          <SectionHeading>Personal Projects · 2026–2027 (Agent-Directed)</SectionHeading>
 
           <article className="border-l-2 border-[#0b5c6b] bg-[#f6f9fa] pl-5 pr-5 py-4">
             <div className="flex flex-wrap items-baseline justify-between gap-2">
@@ -213,6 +213,60 @@ const HomePage = () => {
                 className="text-[#1a4f8b] hover:text-[#0b5c6b] font-medium underline decoration-[#1a4f8b]/40 underline-offset-2 shrink-0"
               >
                 Open live app &amp; demo
+              </a>
+            </div>
+          </article>
+
+          <article className="mt-4 border-l-2 border-[#146b67] bg-[#f7faf9] pl-5 pr-5 py-4">
+            <div className="flex flex-wrap items-baseline justify-between gap-2">
+              <div>
+                <a
+                  href="https://easton-getaway.pnw-web.workers.dev"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  className="group inline-flex items-center gap-1 text-[16px] font-bold text-[#146b67] hover:underline underline-offset-2"
+                >
+                  Easton Getaway
+                  <ArrowUpRight className="w-4 h-4 text-[#146b67]/70" />
+                </a>
+                <div className="text-[13.5px] font-medium text-[#33444f]">
+                  Direct-stay website &amp; two-way calendar sync for a Cascade log cabin
+                </div>
+              </div>
+              <span className="text-[13px] text-[#555555]">Jan 2027 · Live</span>
+            </div>
+
+            <ul className="mt-2.5 space-y-1.5 text-[14px] leading-[1.6] text-[#1b2a33] list-disc pl-5">
+              <li>
+                <strong className="font-semibold">Scope.</strong> Mobile-first cabin site with
+                seasonal hero imagery, interactive photo carousel, curated Airbnb/VRBO reviews,
+                availability-aware direct inquiry flow, and a digital guest guide.
+              </li>
+              <li>
+                <strong className="font-semibold">Architecture.</strong> npm-workspaces monorepo
+                sharing an RFC 5545 .ics parser across a Next.js 15 static export on Cloudflare
+                Workers Static Assets, Node 24 arm64 Lambdas, DynamoDB, EventBridge 2-hour sync,
+                and AWS SES.
+              </li>
+              <li>
+                <strong className="font-semibold">Privacy &amp; cost controls.</strong> Encrypted
+                SSM SecureString feed URLs, public availability API stripping guest names,
+                honeypot + per-IP DynamoDB rate limit + server-side conflict checks, and a $1/mo
+                AWS Budgets guard.
+              </li>
+            </ul>
+
+            <div className="mt-3 flex flex-wrap items-center justify-between gap-2 text-[13px]">
+              <span className="text-[#555555]">
+                Next.js 15 · TypeScript · Cloudflare Workers · AWS Lambda · DynamoDB · EventBridge · SES · SAM
+              </span>
+              <a
+                href="https://easton-getaway.pnw-web.workers.dev"
+                target="_blank"
+                rel="noopener noreferrer"
+                className="text-[#1a4f8b] hover:text-[#146b67] font-medium underline decoration-[#1a4f8b]/40 underline-offset-2 shrink-0"
+              >
+                Visit live site
               </a>
             </div>
           </article>
