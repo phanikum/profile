@@ -316,7 +316,7 @@ const HomePage = () => {
 
         {/* Footer */}
         <footer className="mt-12 pt-4 border-t border-[#b9c9cd] flex flex-wrap items-center justify-between gap-2 text-[12px] text-[#555555]">
-          <span>&copy; 2026 Phani Bhamidipati · Seattle, WA</span>
+          <span>&copy; {new Date().getFullYear()} Phani Bhamidipati · Seattle, WA</span>
           <span>Directed through AI agents</span>
         </footer>
       </div>
