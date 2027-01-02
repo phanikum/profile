@@ -179,6 +179,12 @@ const HomePage = () => {
 
             <ul className="mt-3 space-y-2 text-[14px] leading-[1.6] text-[#1b2a33] list-disc pl-5">
               <li>
+                <strong className="font-semibold">Why I built it.</strong> I wanted a durable
+                historic view of net worth and paired property equity that I fully own — with
+                read-only access, S&amp;P 500 context, and a path to time-weighted returns as
+                history accumulates.
+              </li>
+              <li>
                 <strong className="font-semibold">Scope.</strong> Mobile-first PWA unifying
                 brokerages, 401(k)s, cash, real estate, and paired mortgages with daily snapshots,
                 S&amp;P 500 benchmarking, property equity/LTV trends, and per-account inclusion
@@ -237,6 +243,12 @@ const HomePage = () => {
             </div>
 
             <ul className="mt-2.5 space-y-1.5 text-[14px] leading-[1.6] text-[#1b2a33] list-disc pl-5">
+              <li>
+                <strong className="font-semibold">Why I built it.</strong> Give guests of an active
+                Airbnb/VRBO cabin one practical place for live availability, direct inquiries, and a
+                mobile welcome guide — laying groundwork for direct stays later while exploring
+                calendar sync and abuse-resistant public APIs.
+              </li>
               <li>
                 <strong className="font-semibold">Scope.</strong> Mobile-first cabin site with
                 seasonal hero imagery, interactive photo carousel, curated Airbnb/VRBO reviews,
